@@ -1,41 +1,95 @@
-doc "Awesome Name" {
+doc "Awesome Microblogging" {
   badges [
     custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | > A curated list of tools, platforms, resources, and strategies for **microblogging**, covering platforms, content creation, automation, analytics, and best practices.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "General Resources" {
+    | - **[What is Microblogging?](https://en.wikipedia.org/wiki/Microblogging)** - An overview of microblogging and its evolution.
+    | - **[The History of Microblogging](https://blog.hubspot.com/marketing/what-is-microblogging)** - A guide to the origins and significance of microblogging.
+    | - **[The Power of Microblogs](https://contentmarketinginstitute.com/)** - Insights into why microblogs are effective for content distribution.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Microblogging Platforms" {
+    | - **[X (formerly Twitter)](https://twitter.com/)** - The most popular platform for real-time microblogging.
+    | - **[Mastodon](https://mastodon.social/)** - A decentralized, open-source alternative to Twitter.
+    | - **[Tumblr](https://www.tumblr.com/)** - A microblogging platform known for creative and visual content.
+    | - **[Bluesky Social](https://blueskyweb.xyz/)** - A decentralized microblogging platform currently in development.
+    | - **[Substack Notes](https://substack.com/notes)** - A microblogging feature for Substack users.
+    | - **[Threads by Instagram](https://www.instagram.com/threads/)** - Meta’s microblogging platform for casual sharing.
   }
 
-  section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+  section "Content Creation Tools" {
+    | - **[Canva](https://www.canva.com/)** - Create visuals for your microblogging posts.
+    | - **[Hemingway Editor](https://hemingwayapp.com/)** - A tool for writing clear and concise content.
+    | - **[Grammarly](https://www.grammarly.com/)** - Ensure your microblogs are grammatically correct and engaging.
+    | - **[Zest](https://zest.is/)** - A tool for discovering curated content to share on microblogs.
+    | - **[Lumen5](https://www.lumen5.com/)** - Create quick videos for microblogging platforms.
+  }
+
+  section "Automation Tools" {
+    | - **[Buffer](https://buffer.com/)** - Schedule and publish microblogging content across platforms.
+    | - **[Hootsuite](https://hootsuite.com/)** - Manage and automate microblogging campaigns.
+    | - **[IFTTT](https://ifttt.com/)** - Automate posting and integrations between apps and platforms.
+    | - **[Zapier](https://zapier.com/)** - Connect apps and automate microblogging workflows.
+    | - **[Publer](https://publer.io/)** - Schedule and analyze microblog posts for multiple accounts.
+  }
+
+  section "Analytics and Monitoring" {
+    | - **[Google Analytics](https://analytics.google.com/)** - Track traffic from microblogs to your website.
+    | - **[Social Blade](https://socialblade.com/)** - Analyze microblogging profiles and follower growth.
+    | - **[TweetDeck](https://tweetdeck.twitter.com/)** - Monitor and manage Twitter accounts in real time.
+    | - **[Brand24](https://brand24.com/)** - Monitor mentions and engagement across platforms.
+    | - **[Mastodon Analytics](https://mastodon-analytics.org/)** - Insights into Mastodon account activity and performance.
+  }
+
+  section "Microblogging Strategies" {
+    | - **[Microblogging for Business](https://www.hubspot.com/)** - How businesses can leverage microblogs for engagement.
+    | - **[Hashtag Strategies](https://www.sproutsocial.com/)** - Tips for using hashtags effectively on microblogging platforms.
+    | - **[Engagement Tactics](https://blog.bufferapp.com/)** - Proven methods to boost interactions on microblogs.
+    | - **[Content Curation](https://contentstudio.io/)** - Finding and sharing relevant content to build authority.
+    | - **[Real-Time Marketing](https://blog.hootsuite.com/real-time-marketing/)** - Leveraging microblogs for timely and trending topics.
+  }
+
+  section "Best Practices and Guides" {
+    | - **[Twitter Best Practices](https://help.twitter.com/en/rules-and-policies/twitter-best-practices)** - Official tips for engaging on Twitter.
+    | - **[Microblogging Tips for Beginners](https://www.contentmarketinginstitute.com/)** - A guide to getting started with microblogs.
+    | - **[Visual Content for Microblogs](https://blog.canva.com/)** - How to create eye-catching visuals for better engagement.
+    | - **[How to Build a Following](https://blog.hubspot.com/marketing/how-to-build-social-following)** - Strategies for growing your audience on microblogs.
+    | - **[Data-Driven Microblogging](https://www.sprinklr.com/)** - Using analytics to refine your microblogging strategy.
+  }
+
+  section "Open-Source Tools" {
+    | - **[Pleroma](https://pleroma.social/)** - A lightweight, open-source microblogging platform.
+    | - **[Micro.blog](https://micro.blog/)** - A decentralized, minimalist microblogging service.
+    | - **[WriteFreely](https://writefreely.org/)** - An open-source platform for writing and sharing microblogs.
+    | - **[Mastodon](https://mastodon.social/)** - A decentralized, open-source alternative to mainstream platforms.
+    | - **[Misskey](https://misskey.io/)** - A federated social platform for microblogging with rich features.
+  }
+
+  section "Educational Resources" {
+    | - **[Coursera: Social Media Marketing](https://www.coursera.org/learn/social-media-marketing)** - A course covering microblogging as part of social media strategies.
+    | - **[HubSpot Academy: Social Media Marketing](https://academy.hubspot.com/courses/social-media-marketing)** - Free courses on building effective social media campaigns.
+    | - **[Neil Patel Blog](https://neilpatel.com/blog/)** - Insights and strategies for maximizing microblogging success.
+    | - **[YouTube Channels](https://www.youtube.com/)** - Channels like Social Media Examiner and Buffer for microblogging tips.
+    | - **[Books on Social Media Marketing](https://www.goodreads.com/)** - Books like *Jab, Jab, Jab, Right Hook* by Gary Vaynerchuk.
+  }
+
+  section "Community and Forums" {
+    | - **[r/SocialMedia](https://www.reddit.com/r/socialmedia/)** - A subreddit for discussing social media strategies, including microblogging.
+    | - **[X (Twitter) Communities](https://twitter.com/)** - Join topic-specific communities for networking.
+    | - **[Mastodon Forums](https://discourse.joinmastodon.org/)** - A community for Mastodon users and developers.
+    | - **[Inbound.org](https://inbound.org/)** - A marketing community for sharing and learning.
+    | - **[Slack: Social Media Professionals](https://smprofessionalsslack.com/)** - A Slack group for social media marketers.
   }
 
   section "Contribute" {
@@ -46,16 +100,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
